@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libxml2-2.14.5.tar.xz",
+      "gost12": "6a485d7e90ebb6dbcb0863d893c31cf331407e5306e4a906cc769caaed0023a4",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libxml2-2.14.5.tar.xz",
+      "remote_url": "https://download.gnome.org/sources/libxml2/2.14/libxml2-2.14.5.tar.xz",
+      "sha256": "03d006f3537616833c16c53addcdc32a0eb20e55443cba4038307e3fa7d8d44b",
+      "size": 2327528,
+      "token": "https://download.gnome.org/sources/libxml2/2.14/libxml2-2.14.5.tar.xz",
+      "wanted": "libxml2-2.14.5.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libxml2",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.14.5-1",
+    "name": "libxml2",
+    "release": "1",
+    "version": "2.14.5"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libxml2.spec",
+    "gost12": "c33483f669beefb3f8266d658e98a3efe4d5e7411e307bc72b88aeedbd05a2d4",
+    "preprocessed_sha256": "698d307aba73a555a7f82acd8a7b938f16e928a65d6c0d09283ec8bc8e0c3318",
+    "sha256": "e50ca4b6847b21bbc9f3b8c6cecfc1b6e0f0a39aee28c87a5f09f187c1aeee13"
+  }
+}

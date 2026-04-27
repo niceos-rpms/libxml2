@@ -1,0 +1,110 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libxml2:libxml2:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "ncurses-devel",
+      "pkg-config",
+      "python3-devel",
+      "python3-xml",
+      "readline-devel",
+      "zlib-devel"
+    ],
+    "Provides": [
+      "pkgconfig(libxml-2.0)"
+    ],
+    "Requires": [
+      "libxml2 = 2.14.5-1",
+      "ncurses-libs",
+      "python3",
+      "readline",
+      "zlib"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libxml2@2.14.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "6500fa9006d340aef68b8280b3c2750c82013bfd8d80df1792364b339bfcd709",
+  "metadata_format": 2,
+  "package_dir": "libxml2",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libxml2.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libxml2-2.14.5.tar.xz",
+        "gost12": "6a485d7e90ebb6dbcb0863d893c31cf331407e5306e4a906cc769caaed0023a4",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libxml2-2.14.5.tar.xz",
+        "remote_url": "https://download.gnome.org/sources/libxml2/2.14/libxml2-2.14.5.tar.xz",
+        "sha256": "03d006f3537616833c16c53addcdc32a0eb20e55443cba4038307e3fa7d8d44b",
+        "size": 2327528,
+        "token": "https://download.gnome.org/sources/libxml2/2.14/libxml2-2.14.5.tar.xz",
+        "wanted": "libxml2-2.14.5.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.14.5-1",
+    "gost12": "c33483f669beefb3f8266d658e98a3efe4d5e7411e307bc72b88aeedbd05a2d4",
+    "license": "MIT",
+    "name_tag": "libxml2",
+    "preprocessed_sha256": "698d307aba73a555a7f82acd8a7b938f16e928a65d6c0d09283ec8bc8e0c3318",
+    "release": "1",
+    "sha256": "e50ca4b6847b21bbc9f3b8c6cecfc1b6e0f0a39aee28c87a5f09f187c1aeee13",
+    "summary": "Library for parsing and processing XML documents",
+    "url": "http://xmlsoft.org",
+    "version": "2.14.5"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "download.gnome.org",
+      "xmlsoft.org"
+    ]
+  }
+}
